@@ -1,0 +1,2 @@
+INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to your photo library to select photos for applying the CPM35 filter.";
+INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs permission to save filtered photos to your photo library.";
